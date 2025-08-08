@@ -1,0 +1,13 @@
+Algorithme ProduitScalaire_Orthogonalité
+    Lire n
+
+    Pour k de 1 à n
+        Lire v1
+        Lire v2
+        ps ← dot_product(v1, v2)
+        Si ps = 0
+            Afficher "Les vecteurs sont orthogonaux"
+        Sinon
+            Afficher "Les vecteurs ne sont pas orthogonaux"
+    FinPour
+FinAlgorithme

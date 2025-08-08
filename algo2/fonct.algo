@@ -1,0 +1,6 @@
+Fonction dot_product(v1, v2)
+    ps = 0
+    Pour i de 0 à longueur de v1 - 1
+        ps = ps + v1[i] * v2[i]
+    Retourner ps
+FinFonction

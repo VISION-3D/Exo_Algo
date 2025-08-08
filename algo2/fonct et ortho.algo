@@ -1,0 +1,19 @@
+Algorithme TesterOrthogonalité_Fonction
+    Début
+        Lire n
+        Pour k de 1 à n
+            Lire taille
+            Déclarer v1[taille], v2[taille]
+            Pour i de 0 à taille - 1
+                Lire v1[i]
+            Pour i de 0 à taille - 1
+                Lire v2[i]
+
+            ps ← dot_product(v1, v2, taille)
+
+            Si ps = 0
+                Afficher "Les vecteurs sont orthogonaux"
+            Sinon
+                Afficher "Les vecteurs ne sont pas orthogonaux"
+        FinPour
+    Fin

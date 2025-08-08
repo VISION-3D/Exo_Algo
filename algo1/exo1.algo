@@ -1,0 +1,17 @@
+Début
+    Déclarer tableau1 = [3, 1, 7, 9]
+    Déclarer tableau2 = [2, 4, 1, 9, 3]
+    somme = 0
+
+    // Étape 1 : comparer les éléments de tableau1 avec tableau2
+    Pour i de 0 à longueur(tableau1) - 1
+        Si tableau1[i] n'est pas dans tableau2
+            somme ← somme + tableau1[i]
+
+    // Étape 2 : comparer les éléments de tableau2 avec tableau1
+    Pour j de 0 à longueur(tableau2) - 1
+        Si tableau2[j] n'est pas dans tableau1
+            somme = somme + tableau2[j]
+
+    Afficher "Sortie :", somme
+Fin
